@@ -28,7 +28,7 @@ EDA - EasyEDA, Alitum Circuitmaker
 
 3D printing - Nearly 6 years of experience - And DFM with FDM technology (see Desktop-Robot-Arm)
 
-Sheetmetal forming and cutting ([Desktop-Laptop](https://github.com/MiscellaneousEngineer/Desktop-Laptop))
+Sheetmetal forming and cutting 
 
 Strong microsoldering and soldering skills, PCB rework
 
