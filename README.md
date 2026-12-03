@@ -32,7 +32,7 @@ Manual Sheetmetal forming and cutting, some forging.
 
 Strong microsoldering and soldering skills, PCB rework and repair.
 
-Excel at creative problem solving, system engineering and reverse engineering
+I excel at creative problem solving, system engineering and reverse engineering.
 
 Capable of analysing datasheets, selection and optimization of components for PCBs, as well as PCB layout ([RP2040-SM-PCB](https://github.com/MiscellaneousEngineer/RP2040-SM-PCB))
 Experience with aerospace grade systems on a hobbyist scale ([AETHER rocket project](https://github.com/MiscellaneousEngineer/AETHER-Flight-Computer))
