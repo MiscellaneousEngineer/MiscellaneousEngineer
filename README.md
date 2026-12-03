@@ -4,7 +4,7 @@ Hello!
 
 # What you need to know about me :
 
-I'm a high school student aspiring to work in Robotics and Aerospace.
+I'm a university student in Aerospace engineering.
 
 I'm interested in several domains, notably robotics, aerospace engineering, rocketry, embedded system design and automation.
 
@@ -22,26 +22,27 @@ Basic level in German.
 
 ## My skills:
 
-CAD - Fusion360, FreeCAD, SolidWorks, OnShape
+CAD - Fusion360, FreeCAD, SolidWorks, OnShape, DSS 3DExperience, Blender
 
 EDA - EasyEDA, Alitum Circuitmaker
 
-3D printing - Nearly 6 years of experience - And DFM with FDM technology (see Desktop-Robot-Arm)
+3D printing - Nearly 6 years of profound experience - Good skills with DFM with FDM technology (see Desktop-Robot-Arm)
 
-Sheetmetal forming and cutting 
+Manual Sheetmetal forming and cutting, some forging. 
 
-Strong microsoldering and soldering skills, PCB rework
+Strong microsoldering and soldering skills, PCB rework and repair.
 
-Good at creative problem solving and reverse engineering
+Excel at creative problem solving, system engineering and reverse engineering
 
 Capable of analysing datasheets, selection and optimization of components for PCBs, as well as PCB layout ([RP2040-SM-PCB](https://github.com/MiscellaneousEngineer/RP2040-SM-PCB))
+Experience with aerospace grade systems on a hobbyist scale ([AETHER rocket])
 
 
 
 ## Coding :
 
-I code in C++ mostly but I adapt to other coding languages pretty easily
-
+Preferred language is C, C++ but have previously coded in Assembly and python.
+I adapt fairly well to other languages when needed.
 
 
 ## Competions:
