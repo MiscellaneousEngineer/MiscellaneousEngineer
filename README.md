@@ -1,14 +1,12 @@
 Hello!
 
 
-
 # What you need to know about me :
 
+---
 I'm a university student in Aerospace engineering.
-
 I'm interested in several domains, notably robotics, aerospace engineering, rocketry, embedded system design and automation.
-
-I've self taught nearly all of the knowledge I apply in my projects
+I've self taught nearly all of the knowledge I apply in my projects but I continue to learn as I work.
 
 I have successfuly completed several personal projects independently ( see my repositories )
 
@@ -40,9 +38,8 @@ Experience with aerospace grade systems on a hobbyist scale ([AETHER rocket proj
 
 
 ## Coding :
-
-Preferred language is C, C++ but have previously coded in Assembly and python.
-I adapt fairly well to other languages when needed.
+My preffered language is C, but I've used C++ and python.
+I'm flexible with what language I work with but naturally it takes me a moment to adapt.
 
 
 ## Competions:
